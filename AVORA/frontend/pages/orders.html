@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Orders | AVORA</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/orders.css">
+</head>
+<body>
+
+    <div class="top-strip">AVORA — YOUR PURCHASES</div>
+
+    <nav class="orders-navbar">
+        <a href="customer.html" class="orders-logo">AVORA</a>
+
+        <div class="nav-links">
+            <a href="customer.html">Shop</a>
+            <a href="cart.html">Cart</a>
+            
+            <span id="username"></span>
+            <button id="logout-btn">Logout</button>
+        </div>
+    </nav>
+
+    <main class="orders-page">
+
+        <div class="orders-heading">
+            <p class="eyebrow">YOUR PURCHASES</p>
+            <h1>My Orders</h1>
+            <p>Track and manage all your AVORA orders in one place.</p>
+        </div>
+
+        <div id="orders-message">Loading your orders...</div>
+
+        <div class="orders-grid">
+
+            <section class="order-column">
+                <h2>Current Orders</h2>
+                <div id="current-orders" class="order-list"></div>
+            </section>
+
+            <section class="order-column">
+                <h2>Past Orders</h2>
+                <div id="past-orders" class="order-list"></div>
+            </section>
+
+            <section class="order-column">
+                <h2>Cancelled Orders</h2>
+                <div id="cancelled-orders" class="order-list"></div>
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer class="orders-footer">
+        © 2026 AVORA. All Rights Reserved.
+    </footer>
+
+    <script src="../js/orders.js"></script>
+</body>
+</html>

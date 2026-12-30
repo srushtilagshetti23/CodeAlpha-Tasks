@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messages | SOCIO</title>
+
+    <link rel="stylesheet" href="css/chat.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="aurora aurora-one"></div>
+    <div class="aurora aurora-two"></div>
+
+    <header class="topbar">
+        <a href="home.html" class="brand">✦ SOCIO</a>
+
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="profile.html">Profile</a>
+            <a href="notifications.html">Notifications</a>
+            <a href="chat.html" class="active">Messages</a>
+            <button id="logoutButton">Logout</button>
+        </nav>
+    </header>
+
+    <main class="chat-page">
+
+        <div class="page-heading">
+            <span class="eyebrow">YOUR SPACE TO CONNECT</span>
+            <h1>Your <span>Messages</span></h1>
+            <p>Conversations make connections meaningful.</p>
+        </div>
+
+        <section class="chat-layout">
+
+            <!-- CONVERSATION SIDEBAR -->
+            <aside class="conversation-panel">
+
+                <div class="conversation-heading">
+                    <h2>Messages</h2>
+                    <span class="online-indicator">● Connected</span>
+                </div>
+
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input
+                        type="text"
+                        id="conversationSearch"
+                        placeholder="Search conversations..."
+                    >
+                </div>
+
+                <div id="conversationList" class="conversation-list">
+                    <p class="loading-text">Loading conversations...</p>
+                </div>
+
+            </aside>
+
+            <!-- CHAT WINDOW -->
+            <section class="message-panel">
+
+                <div id="emptyChat" class="empty-chat">
+                    <div class="empty-icon">✉</div>
+                    <h2>Your conversations live here</h2>
+                    <p>Select a conversation from the left to start messaging.</p>
+                </div>
+
+                <div id="activeChat" class="active-chat" hidden>
+
+                    <div class="chat-header">
+                        <div class="chat-user-info">
+                            <div class="user-avatar" id="chatAvatar">U</div>
+
+                            <div>
+                                <h3 id="chatUsername">Username</h3>
+                                <p>On SOCIO</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="messagesContainer" class="messages-container">
+                    </div>
+
+                    <form id="messageForm" class="message-form">
+
+                        <input
+                            type="text"
+                            id="messageInput"
+                            placeholder="Write a message..."
+                            maxlength="5000"
+                            autocomplete="off"
+                            required
+                        >
+
+                        <button type="submit" id="sendButton">
+                            Send ➤
+                        </button>
+
+                    </form>
+
+                    <p id="chatStatus" class="chat-status"></p>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <script src="js/chat.js"></script>
+
+</body>
+</html>

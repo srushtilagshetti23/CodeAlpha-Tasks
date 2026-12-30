@@ -1,0 +1,380 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --navy: #101329;
+    --indigo: #393B83;
+    --violet: #7768D8;
+    --cyan: #45C5D8;
+    --pink: #E69BD5;
+    --white: #F7F7FF;
+    --lavender: #B9B5D8;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    color: var(--white);
+    background: var(--navy);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow-x: hidden;
+    padding: 80px 20px 40px;
+    position: relative;
+}
+
+.aurora {
+    position: fixed;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: 0.35;
+    pointer-events: none;
+    animation: float 9s ease-in-out infinite alternate;
+}
+
+.aurora-one {
+    width: 350px;
+    height: 350px;
+    background: var(--violet);
+    top: -100px;
+    left: -100px;
+}
+
+.aurora-two {
+    width: 300px;
+    height: 300px;
+    background: var(--pink);
+    bottom: -100px;
+    right: -80px;
+    animation-delay: 2s;
+}
+
+.aurora-three {
+    width: 250px;
+    height: 250px;
+    background: var(--cyan);
+    top: 40%;
+    right: 30%;
+    opacity: 0.12;
+    animation-delay: 4s;
+}
+
+@keyframes float {
+    from {
+        transform: translate(0, 0);
+    }
+
+    to {
+        transform: translate(35px, 25px);
+    }
+}
+
+.back-home {
+    position: absolute;
+    top: 30px;
+    left: 35px;
+    color: var(--lavender);
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.back-home:hover {
+    color: var(--cyan);
+    transform: translateX(-4px);
+}
+
+.login-container {
+    width: 100%;
+    max-width: 1050px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+    position: relative;
+    z-index: 1;
+}
+
+.welcome-section {
+    padding: 30px;
+    animation: slideIn 0.9s ease;
+}
+
+.brand-logo {
+    color: var(--cyan);
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 45px;
+}
+
+.welcome-section h1 {
+    font-size: clamp(48px, 6vw, 70px);
+    line-height: 1.12;
+    font-weight: 700;
+    background: linear-gradient(
+        100deg,
+        var(--white),
+        var(--pink),
+        var(--cyan)
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.welcome-text {
+    color: var(--lavender);
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 390px;
+    margin-top: 22px;
+}
+
+.welcome-decoration {
+    display: flex;
+    gap: 25px;
+    margin-top: 45px;
+    color: var(--pink);
+    font-size: 27px;
+}
+
+.welcome-decoration span:nth-child(2) {
+    color: var(--cyan);
+    animation: sparkle 2s infinite;
+}
+
+@keyframes sparkle {
+    50% {
+        opacity: 0.3;
+        transform: scale(0.8);
+    }
+}
+
+.login-card {
+    width: 100%;
+    padding: 45px 40px;
+    border: 1px solid rgba(185, 181, 216, 0.25);
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 20px 70px rgba(0, 0, 0, 0.25);
+    animation: slideUp 0.9s ease;
+}
+
+.card-heading {
+    margin-bottom: 35px;
+}
+
+.small-heading {
+    color: var(--cyan);
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.card-heading h2 {
+    font-size: 36px;
+    margin-top: 8px;
+}
+
+.card-heading p {
+    color: var(--lavender);
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.input-group {
+    margin-bottom: 24px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 9px;
+    color: var(--white);
+}
+
+.input-group input {
+    width: 100%;
+    padding: 15px 17px;
+    border-radius: 12px;
+    border: 1px solid rgba(185, 181, 216, 0.25);
+    background: rgba(16, 19, 41, 0.65);
+    color: var(--white);
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input::placeholder {
+    color: #8583A7;
+}
+
+.input-group input:focus {
+    border-color: var(--cyan);
+    box-shadow: 0 0 15px rgba(69, 197, 216, 0.15);
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.password-wrapper input {
+    padding-right: 65px;
+}
+
+.password-wrapper button {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: var(--cyan);
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.login-message {
+    min-height: 20px;
+    font-size: 12px;
+    margin-bottom: 12px;
+    color: var(--pink);
+}
+
+.login-button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(110deg, var(--violet), var(--pink));
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-button span {
+    margin-left: 8px;
+}
+
+.login-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(119, 104, 216, 0.35);
+}
+
+.login-button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.signup-link {
+    text-align: center;
+    margin-top: 28px;
+    font-size: 12px;
+    color: var(--lavender);
+}
+
+.signup-link a {
+    color: var(--cyan);
+    text-decoration: none;
+    font-weight: 600;
+    margin-left: 5px;
+}
+
+.signup-link a:hover {
+    color: var(--pink);
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 800px) {
+    .login-container {
+        max-width: 480px;
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .welcome-section {
+        text-align: center;
+        padding: 10px;
+    }
+
+    .brand-logo {
+        margin-bottom: 20px;
+    }
+
+    .welcome-section h1 {
+        font-size: 48px;
+    }
+
+    .welcome-text {
+        margin: 15px auto 0;
+    }
+
+    .welcome-decoration {
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    .login-card {
+        padding: 35px 25px;
+    }
+}
+
+@media (max-width: 450px) {
+    body {
+        padding: 80px 15px 30px;
+    }
+
+    .back-home {
+        top: 20px;
+        left: 20px;
+    }
+
+    .welcome-section h1 {
+        font-size: 42px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}

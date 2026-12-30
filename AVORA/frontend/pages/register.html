@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | AVORA</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="auth-body">
+
+    <div class="auth-card">
+
+        <a href="../index.html" class="auth-logo">
+            AVORA<span>.</span>
+        </a>
+
+        <h2>Create Account</h2>
+        <p>Join AVORA and discover everyday technology.</p>
+
+        <form id="registerForm">
+
+            <input type="text" id="regUsername"
+                placeholder="Enter username" required>
+
+            <input type="email" id="regEmail"
+                placeholder="Enter email address" required>
+
+            <label for="accountType">Register As</label>
+
+            <select id="accountType" required>
+                <option value="" disabled selected>Select account type</option>
+                <option value="customer">Customer</option>
+                <option value="business">Business</option>
+            </select>
+
+            <input type="password" id="regPassword"
+                placeholder="Create password" required>
+
+            <input type="password" id="confirmPassword"
+                placeholder="Confirm password" required>
+
+            <button type="submit">Create Account</button>
+
+        </form>
+
+        <p id="message"></p>
+
+        <div class="auth-switch">
+            Already have an account?
+            <a href="login.html">Login</a>
+        </div>
+
+    </div>
+
+    <script src="../js/auth.js"></script>
+</body>
+</html>

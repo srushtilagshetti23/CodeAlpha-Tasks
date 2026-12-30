@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Post | SOCIO</title>
+    <link rel="stylesheet" href="css/create-post.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:,">
+</head>
+<body>
+    <div class="aurora aurora-one"></div>
+    <div class="aurora aurora-two"></div>
+
+    <header class="topbar">
+        <a class="brand" href="home.html">✦ SOCIO</a>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="profile.html">Profile</a>
+            <a class="active" href="create-post.html">Create Post</a>
+            <button id="logoutButton">Logout</button>
+        </nav>
+    </header>
+
+    <main class="create-container">
+        <div class="page-heading">
+            <span class="eyebrow">SHARE YOUR MOMENT</span>
+            <h1>Create a <span>Post</span></h1>
+            <p>Every moment deserves a place in your story.</p>
+        </div>
+
+        <section class="glass-card composer">
+            <div class="composer-heading">
+                <div class="composer-icon">✦</div>
+                <div>
+                    <h2>What's on your mind?</h2>
+                    <p>Share something with your SOCIO community.</p>
+                </div>
+            </div>
+
+            <form id="createPostForm">
+
+                <label for="postImage">
+                    Choose an image <span>(optional)</span>
+                </label>
+
+                <input
+                    type="file"
+                    id="postImage"
+                    name="image"
+                    accept="image/jpeg,image/png,image/gif,image/webp"
+                >
+
+                <label for="postContent">
+                    Write a caption <span>(optional)</span>
+                </label>
+
+                <textarea
+                    id="postContent"
+                    name="content"
+                    rows="4"
+                    maxlength="2000"
+                    placeholder="Write something about your post... ✨"
+                ></textarea>
+
+                <div id="imagePreviewContainer" class="preview-container" hidden>
+                    <p>Image preview</p>
+                    <img id="imagePreview" src="" alt="Selected post image">
+                </div>
+
+                <p id="createPostMessage" class="status-message" role="alert"></p>
+
+                <div class="composer-actions">
+                    <a href="home.html" class="cancel-button">Cancel</a>
+                    <button type="submit" id="publishButton" class="publish-button">
+                        Publish Post <span>→</span>
+                    </button>
+                </div>
+
+            </form>
+        </section>
+    </main>
+
+    <script src="js/create-post.js"></script>
+</body>
+</html>
+```

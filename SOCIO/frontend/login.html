@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | SOCIO</title>
+
+    <link rel="stylesheet" href="css/login.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="aurora aurora-one"></div>
+    <div class="aurora aurora-two"></div>
+    <div class="aurora aurora-three"></div>
+
+    <a href="index.html" class="back-home">← Back to Home</a>
+
+    <main class="login-container">
+
+        <section class="welcome-section">
+
+            <div class="brand-logo">✦ SOCIO</div>
+
+            <h1>Welcome<br>Back!</h1>
+
+            <p class="welcome-text">
+                Your people, your moments, your space.
+                Pick up right where you left off.
+            </p>
+
+            <div class="welcome-decoration">
+                <span>✧</span>
+                <span>✦</span>
+                <span>✧</span>
+            </div>
+
+        </section>
+
+        <section class="login-card">
+
+            <div class="card-heading">
+                <span class="small-heading">YOUR SPACE AWAITS</span>
+                <h2>Log In</h2>
+                <p>Enter your credentials to continue.</p>
+            </div>
+
+            <form id="loginForm">
+
+                <div class="input-group">
+                    <label for="username">Username</label>
+
+                    <input
+                        type="text"
+                        id="username"
+                        name="username"
+                        placeholder="Enter your username"
+                        autocomplete="username"
+                        required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Password</label>
+
+                    <div class="password-wrapper">
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Enter your password"
+                            autocomplete="current-password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            id="togglePassword"
+                            aria-label="Show password"
+                        >
+                            Show
+                        </button>
+
+                    </div>
+                </div>
+
+                <p id="loginMessage" class="login-message" role="alert"></p>
+
+                <button type="submit" id="loginButton" class="login-button">
+                    Login <span>→</span>
+                </button>
+
+            </form>
+
+            <div class="signup-link">
+                Don't have an account?
+                <a href="register.html">Sign Up</a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/login.js"></script>
+
+</body>
+</html>

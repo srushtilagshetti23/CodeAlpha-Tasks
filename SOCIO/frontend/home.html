@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | SOCIO</title>
+
+    <link rel="stylesheet" href="css/home.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="aurora aurora-one"></div>
+    <div class="aurora aurora-two"></div>
+
+    <header class="topbar">
+        <a class="brand" href="home.html">✦ SOCIO</a>
+
+        <nav>
+            <a class="active" href="home.html">Home</a>
+            <a href="profile.html">Profile</a>
+            <a href="create-post.html">Create Post</a>
+
+            <div class="user-search">
+                <input type="text" id="userSearchInput"
+                    placeholder="Search people..." autocomplete="off">
+                <div id="searchResults" class="search-results"></div>
+            </div>
+
+            <a href="chat.html" class="chat-icon" title="Messages">✉</a>
+
+            <button id="logoutButton" class="logout-button">Logout</button>
+        </nav>
+    </header>
+
+    <main class="feed-layout">
+
+        <!-- LEFT PANEL -->
+        <aside class="welcome-panel glass-card">
+            <span class="eyebrow">YOUR COMMUNITY</span>
+
+            <h1>Welcome to<br><span>SOCIO.</span></h1>
+
+            <p>Discover moments, share thoughts and connect beyond limits.</p>
+
+            <button id="openStoryButton" class="story-create-button">
+                ＋ Create Story
+            </button>
+        </aside>
+
+
+        <!-- MAIN FEED -->
+        <section class="feed-column">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">YOUR WORLD</span>
+                    <h2>Explore feed</h2>
+                </div>
+
+                <button id="refreshButton" class="outline-button">
+                    ↻ Refresh
+                </button>
+            </div>
+
+
+            <!-- STORIES -->
+            <div class="stories-panel glass-card">
+
+                <h3>Stories <span class="coming-soon">24 HOURS</span></h3>
+
+                <div id="storyList" class="story-list">
+
+                    <button class="story-item" id="addStoryButton" type="button">
+                        <div class="story-circle add-story">＋</div>
+                        <span class="muted">Your story</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- POSTS -->
+            <div id="feedMessage" class="status-message"></div>
+
+            <div id="postsContainer" class="posts-container"></div>
+
+        </section>
+
+
+        <!-- RIGHT PANEL -->
+        <aside class="right-panel">
+
+            <div class="glass-card side-card">
+                <span class="eyebrow">A LITTLE REMINDER</span>
+                <h3>Stay connected.</h3>
+                <p>Every connection starts with a hello. Keep sharing your moments.</p>
+            </div>
+
+            <div class="glass-card side-card">
+                <span class="eyebrow">YOUR COMMUNITY</span>
+                <h3>Find your people.</h3>
+                <p>Search for people on SOCIO and send them a connection request.</p>
+                <a href="#userSearchInput" class="gradient-link">Discover people</a>
+            </div>
+
+            <div class="glass-card side-card">
+                <span class="eyebrow">MESSAGES</span>
+                <h3>Stay in touch.</h3>
+                <p>Continue conversations and connect with people.</p>
+                <a href="chat.html" class="gradient-link">Open Chats</a>
+            </div>
+
+        </aside>
+
+    </main>
+
+
+    <!-- CREATE STORY MODAL -->
+    <div id="storyModal" class="feature-modal">
+
+        <div class="feature-modal-content">
+
+            <button type="button" class="modal-close" id="closeStoryModal">×</button>
+
+            <span class="eyebrow">SHARE A MOMENT</span>
+            <h2>Create Story</h2>
+
+            <form id="storyForm">
+
+                <label for="storyMedia">Choose an image or video</label>
+
+                <input
+                    type="file"
+                    id="storyMedia"
+                    accept="image/*,video/mp4,video/webm"
+                    required
+                >
+
+                <div id="storyPreview" class="story-preview"></div>
+
+                <textarea
+                    id="storyCaption"
+                    maxlength="300"
+                    placeholder="Add a caption (optional)..."
+                ></textarea>
+
+                <button type="submit" class="gradient-button">
+                    Share Story
+                </button>
+
+            </form>
+
+        </div>
+    </div>
+
+
+    <!-- STORY VIEWER -->
+    <div id="storyViewer" class="feature-modal">
+
+        <div class="story-viewer-content">
+
+            <button type="button" class="modal-close" id="closeStoryViewer">×</button>
+
+            <div id="storyViewerMedia"></div>
+            <p id="storyViewerCaption"></p>
+
+        </div>
+
+    </div>
+
+
+    <script src="js/home.js"></script>
+
+</body>
+</html>

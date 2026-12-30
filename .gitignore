@@ -1,0 +1,42 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Node.js
+node_modules/
+**/node_modules/
+
+# Python
+venv/
+env/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Django and databases
+*.log
+db.sqlite3
+*.sqlite3
+
+# Uploaded media and runtime files
+media/
+uploads/*
+!uploads/.gitkeep
+
+# Archives
+*.zip
+
+# Build files
+dist/
+build/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+

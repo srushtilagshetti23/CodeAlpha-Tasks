@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AVORA | Business Orders</title>
+    <link rel="stylesheet" href="../css/business-orders.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="business.html" class="logo">AVORA</a>
+        <div class="nav-links">
+            <a href="business.html">Dashboard</a>
+            <a href="business-orders.html" class="active">Orders</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <section class="page-heading">
+            <p class="eyebrow">BUSINESS MANAGEMENT</p>
+            <h1>Customer Orders</h1>
+            <p>Manage and track orders placed for your products.</p>
+        </section>
+
+        <section class="summary">
+            <div class="summary-card">
+                <span>Total Orders</span>
+                <h2 id="totalOrders">0</h2>
+            </div>
+            <div class="summary-card">
+                <span>Pending Orders</span>
+                <h2 id="pendingOrders">0</h2>
+            </div>
+            <div class="summary-card">
+                <span>Delivered Orders</span>
+                <h2 id="deliveredOrders">0</h2>
+            </div>
+        </section>
+
+        <section class="orders-section">
+            <div class="section-heading">
+                <h2>All Orders</h2>
+                <button id="refreshBtn" class="refresh-btn">Refresh</button>
+            </div>
+
+            <p id="message"></p>
+            <div id="ordersList">
+                <p class="loading">Loading orders...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="../js/business-orders.js"></script>
+</body>
+</html>
